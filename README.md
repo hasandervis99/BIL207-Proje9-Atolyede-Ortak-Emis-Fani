@@ -86,7 +86,7 @@ Y2 = A'B'CD' + A'BCD' + AB'CD' + ABCD' + ABCD
 
 Satırlar AB, sütunlar CD olarak Gray kodu sırasıyla (00, 01, 11, 10) dizilmiştir.
 
-![Karnaugh haritaları](gorseller/kmap.png)
+![Karnaugh haritaları](kmap.png)
 
 ### Y1 – Fanı çalıştır
 
@@ -145,11 +145,11 @@ Sadeleştirilmiş denklemler, 16 giriş birleşiminin tamamında doğruluk tablo
 
 ## 6. Devre Tasarımı
 
-![Devre şeması](gorseller/devre.png)
+![Devre şeması](devre.png)
 
 CircuitVerse üzerindeki devre ([bağlantı](https://circuitverse.org/users/501486/projects/proje-9-atolyede-ortak-emis-fani)):
 
-![CircuitVerse devresi](gorseller/circuitverse.png)
+![CircuitVerse devresi](circuitverse.png)
 
 Kullanılan kapılar (tek devrede, iki çıkış):
 
